@@ -1,0 +1,20 @@
+# ── Web framework ────────────────────────────────────────────────────────────
+fastapi==0.115.5          # Otomatik OpenAPI/Swagger, async, pydantic entegrasyonu
+uvicorn[standard]==0.32.1 # ASGI sunucusu (--reload geliştirme için)
+python-multipart==0.0.17  # CSV dosya upload (multipart/form-data) desteği
+
+# ── Veri & DB ────────────────────────────────────────────────────────────────
+SQLAlchemy==2.0.36        # SQLite ORM — şema netliği, test edilebilirlik
+pandas==2.2.3             # Toplu CSV okuma/normalize, pozisyonel kolon eşleme
+openpyxl==3.1.5           # Validasyon/kayıt raporlarını Excel (.xlsx) olarak dışa aktarma
+
+# ── Validasyon & ayar ────────────────────────────────────────────────────────
+pydantic==2.10.3          # API payload tip+aralık kısıtları (endpoint sözleşmesi)
+pydantic-settings==2.6.1  # .env okuma (BaseSettings)
+python-dotenv==1.0.1      # .env yükleme
+
+# ── HTTP client (hedef API) ──────────────────────────────────────────────────
+httpx==0.28.1             # Async HTTP, timeout, retry/backoff'a uygun
+
+# ── Test ─────────────────────────────────────────────────────────────────────
+pytest==8.3.4             # httpx.MockTransport ile API mock (ek bağımlılık gerekmez)

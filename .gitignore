@@ -1,0 +1,36 @@
+# Secrets — gerçek .env asla repoya girmez (.env.example paylaşılır)
+.env
+backend/.env
+frontend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+env/
+venv/
+.venv/
+
+# SQLite veritabanı (import sırasında üretilir)
+*.db
+*.sqlite
+*.sqlite3
+backend/*.db
+
+# Node / frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+*.tsbuildinfo
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Uploads (geçici yüklenen dosyalar)
+backend/uploads/
+
+MAGNA_Software_Developer/
